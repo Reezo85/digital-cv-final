@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional CV Portfolio - Reginald Boyd</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header-flex">
+    <div class="profile-pic-container">
+      <img src="IMG_0021.JPG" alt="Profile picture of Reginald Boyd" />
+    </div>
+    <div class="title-container">
+      <h1>Crafting Code & Building Dreams - My Developer Journey</h1>
+      <p>A driven and imaginative aspiring software developer with a hunger to learn fast, build bold, and break the mold.</p>
+    </div>
+    <div class="contact-info">
+      <p>Email: <a href="mailto:reggiedboyd@icloud.com">reggiedboyd@icloud.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/reginald-boyd-5257b8217">LinkedIn Profile</a></p>
+    </div>
+  </header>
+
+  <section id="contact-form">
+    <h2>Get in Touch</h2>
+    <form action="#" method="post">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="example@email.com" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+
+      <label for="organization">Organization:</label>
+      <input type="text" id="organization" name="organization" placeholder="Company or group">
+
+      <label for="role">Your Role:</label>
+      <input type="text" id="role" name="role" placeholder="Your title or position">
+
+      <label for="reason">Reason for Contact:</label>
+      <select id="reason" name="reason" required>
+        <option value="">--Please choose an option--</option>
+        <option value="job">Job Opportunity</option>
+        <option value="collaboration">Collaboration</option>
+        <option value="feedback">Feedback</option>
+        <option value="other">Other</option>
+      </select>
+
+      <label>Preferred Contact Method:</label>
+      <input type="radio" id="contact-email" name="preferred_contact" value="email" checked>
+      <label for="contact-email">Email</label>
+      <input type="radio" id="contact-phone" name="preferred_contact" value="phone">
+      <label for="contact-phone">Phone</label>
+
+      <label for="message">Your Message:</label>
+      <textarea id="message" name="message" rows="5" cols="40" placeholder="Type your message here..." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- =============================== -->
+  <!-- Technical Skills Table Section -->
+  <!-- =============================== -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <!-- Table outlining core skills -->
+    <table>
+      <thead>
+        <tr>
+          <th>Skill</th>
+          <th>Proficiency</th>
+          <th>Years of Experience</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>HTML & CSS</td>
+          <td>Advanced</td>
+          <td>2</td>
+        </tr>
+        <tr>
+          <td>JavaScript</td>
+          <td>Intermediate</td>
+          <td>1</td>
+        </tr>
+        <tr>
+          <td>Git & GitHub</td>
+          <td>Intermediate</td>
+          <td>1</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+</body>
+</html>
